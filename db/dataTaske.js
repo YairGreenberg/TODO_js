@@ -7,5 +7,10 @@ export let tasks = [
      details:";",
      status: "d"
 
-    }]
-
+    },
+    {name:"a",
+     id: "hg",
+     courentTime: new Date(),
+     details:";",
+     status: "a"
+    }];

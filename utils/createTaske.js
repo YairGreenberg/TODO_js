@@ -5,13 +5,12 @@ export function createtask(name,details,status)
 {
     let task = {
     id: nanoid(4),
-    courentTime: new Date().toISOString().replace(/T/, ' ').replace(/..+/, ''),
+    courentTime: new Date(),
     name:name,
     details:details,
     status: status
     }
-    tasks.push(task)
-    console.log(tasks);
-    
+    tasks.push(task);    
 
 }
+
